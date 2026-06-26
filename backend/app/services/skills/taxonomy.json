@@ -1,0 +1,470 @@
+{
+  "python": {
+    "name": "Python",
+    "category": "programming_language",
+    "aliases": ["py", "python3", "python2"],
+    "inferred": ["Software Engineering", "Backend Development"]
+  },
+  "javascript": {
+    "name": "JavaScript",
+    "category": "programming_language",
+    "aliases": ["js", "es6", "javascript/typescript"],
+    "inferred": ["Web Development", "Frontend Development"]
+  },
+  "typescript": {
+    "name": "TypeScript",
+    "category": "programming_language",
+    "aliases": ["ts"],
+    "inferred": ["JavaScript", "Web Development", "Frontend Development"]
+  },
+  "java": {
+    "name": "Java",
+    "category": "programming_language",
+    "aliases": ["java se", "java ee", "j2ee"],
+    "inferred": ["Software Engineering", "Object-Oriented Programming", "Backend Development"]
+  },
+  "c++": {
+    "name": "C++",
+    "category": "programming_language",
+    "aliases": ["cpp", "c/c++"],
+    "inferred": ["Software Engineering", "Systems Programming", "Object-Oriented Programming"]
+  },
+  "go": {
+    "name": "Go",
+    "category": "programming_language",
+    "aliases": ["golang"],
+    "inferred": ["Software Engineering", "Systems Programming", "Backend Development", "Microservices"]
+  },
+  "rust": {
+    "name": "Rust",
+    "category": "programming_language",
+    "aliases": ["rustlang"],
+    "inferred": ["Software Engineering", "Systems Programming", "Memory Safety"]
+  },
+  "fastapi": {
+    "name": "FastAPI",
+    "category": "framework",
+    "aliases": ["fast-api"],
+    "inferred": ["Python", "REST API", "Backend Development", "Web Development"]
+  },
+  "react": {
+    "name": "React",
+    "category": "framework",
+    "aliases": ["reactjs", "react.js", "react native"],
+    "inferred": ["JavaScript", "TypeScript", "Frontend Development", "Web Development", "UI/UX Design"]
+  },
+  "django": {
+    "name": "Django",
+    "category": "framework",
+    "aliases": ["django-rest-framework", "drf"],
+    "inferred": ["Python", "Backend Development", "Web Development", "REST API"]
+  },
+  "spring boot": {
+    "name": "Spring Boot",
+    "category": "framework",
+    "aliases": ["spring", "spring-boot", "spring framework"],
+    "inferred": ["Java", "Backend Development", "Microservices", "Web Development"]
+  },
+  "docker": {
+    "name": "Docker",
+    "category": "devops",
+    "aliases": ["docker-compose", "containers"],
+    "inferred": ["DevOps", "Cloud Computing", "Containerization"]
+  },
+  "kubernetes": {
+    "name": "Kubernetes",
+    "category": "devops",
+    "aliases": ["k8s", "eks", "gke", "aks"],
+    "inferred": ["Docker", "DevOps", "Cloud Computing", "Container Orchestration"]
+  },
+  "terraform": {
+    "name": "Terraform",
+    "category": "devops",
+    "aliases": ["infrastructure as code", "iac"],
+    "inferred": ["DevOps", "Cloud Computing", "Infrastructure as Code"]
+  },
+  "postgresql": {
+    "name": "PostgreSQL",
+    "category": "database",
+    "aliases": ["postgres", "postgresql database"],
+    "inferred": ["SQL", "Relational Databases", "Database Design"]
+  },
+  "mongodb": {
+    "name": "MongoDB",
+    "category": "database",
+    "aliases": ["mongo", "nosql database"],
+    "inferred": ["NoSQL", "Databases", "Document Store"]
+  },
+  "redis": {
+    "name": "Redis",
+    "category": "database",
+    "aliases": ["redis-cache"],
+    "inferred": ["Caching", "NoSQL", "Databases", "In-Memory Databases"]
+  },
+  "chromadb": {
+    "name": "ChromaDB",
+    "category": "database",
+    "aliases": ["chroma", "vector database"],
+    "inferred": ["Vector Databases", "NoSQL", "Databases", "Artificial Intelligence", "Machine Learning"]
+  },
+  "siemens rulestream": {
+    "name": "Siemens Rulestream",
+    "category": "tool",
+    "aliases": ["rulestream", "siemens rulestream engineer", "rulestream developer"],
+    "inferred": ["Knowledge-Based Engineering", "ETO", "CTO", "Rule Authoring", "CAD Automation", "CAD", "PLM"]
+  },
+  "nx": {
+    "name": "NX",
+    "category": "tool",
+    "aliases": ["siemens nx", "ug-nx", "unigraphics"],
+    "inferred": ["CAD", "PLM", "CAD Automation", "3D Modeling", "Mechanical Engineering"]
+  },
+  "teamcenter": {
+    "name": "Teamcenter",
+    "category": "tool",
+    "aliases": ["siemens teamcenter", "plm teamcenter"],
+    "inferred": ["PLM", "Product Lifecycle Management", "Data Management", "Mechanical Engineering"]
+  },
+  "cad": {
+    "name": "CAD",
+    "category": "domain",
+    "aliases": ["computer-aided design", "computer aided design", "3d cad"],
+    "inferred": ["Mechanical Engineering", "3D Modeling", "Product Design"]
+  },
+  "plm": {
+    "name": "PLM",
+    "category": "domain",
+    "aliases": ["product lifecycle management", "product life cycle management"],
+    "inferred": ["Product Design", "Mechanical Engineering", "Data Management"]
+  },
+  "knowledge-based engineering": {
+    "name": "Knowledge-Based Engineering",
+    "category": "domain",
+    "aliases": ["kbe", "knowledge based engineering"],
+    "inferred": ["CAD Automation", "ETO", "CTO", "Software Engineering"]
+  },
+  "eto": {
+    "name": "ETO",
+    "category": "domain",
+    "aliases": ["engineer-to-order", "engineer to order"],
+    "inferred": ["CAD Automation", "CTO", "Product Customization"]
+  },
+  "cto": {
+    "name": "CTO",
+    "category": "domain",
+    "aliases": ["configure-to-order", "configure to order"],
+    "inferred": ["CAD Automation", "ETO", "Product Customization"]
+  },
+  "rule authoring": {
+    "name": "Rule Authoring",
+    "category": "domain",
+    "aliases": ["rule author", "rules engine"],
+    "inferred": ["Knowledge-Based Engineering", "Software Engineering"]
+  },
+  "cad automation": {
+    "name": "CAD Automation",
+    "category": "domain",
+    "aliases": ["automated cad", "cad customisation", "cad customization"],
+    "inferred": ["CAD", "Software Engineering", "3D Modeling"]
+  },
+  "machine learning": {
+    "name": "Machine Learning",
+    "category": "domain",
+    "aliases": ["ml", "statistical learning"],
+    "inferred": ["Data Science", "Python", "Artificial Intelligence", "Mathematical Analysis"]
+  },
+  "deep learning": {
+    "name": "Deep Learning",
+    "category": "domain",
+    "aliases": ["dl", "neural networks"],
+    "inferred": ["Machine Learning", "Artificial Intelligence", "Python", "Computer Vision", "NLP"]
+  },
+  "tensorflow": {
+    "name": "TensorFlow",
+    "category": "framework",
+    "aliases": ["tf"],
+    "inferred": ["Python", "Machine Learning", "Deep Learning", "Artificial Intelligence"]
+  },
+  "pytorch": {
+    "name": "PyTorch",
+    "category": "framework",
+    "aliases": ["torch"],
+    "inferred": ["Python", "Machine Learning", "Deep Learning", "Artificial Intelligence"]
+  },
+  "data engineering": {
+    "name": "Data Engineering",
+    "category": "domain",
+    "aliases": ["big data engineering", "data pipelines"],
+    "inferred": ["SQL", "ETL", "Data Pipelines", "Big Data", "Data Warehousing"]
+  },
+  "etl": {
+    "name": "ETL",
+    "category": "domain",
+    "aliases": ["extract transform load", "extract-transform-load"],
+    "inferred": ["Data Engineering", "SQL", "Data Pipelines"]
+  },
+  "apache spark": {
+    "name": "Apache Spark",
+    "category": "framework",
+    "aliases": ["spark", "pyspark"],
+    "inferred": ["Data Engineering", "Big Data", "Scala", "Python"]
+  },
+  "apache kafka": {
+    "name": "Apache Kafka",
+    "category": "tool",
+    "aliases": ["kafka"],
+    "inferred": ["Data Engineering", "Big Data", "Real-time Streaming", "Event-Driven Architecture"]
+  },
+  "agile": {
+    "name": "Agile",
+    "category": "soft_skill",
+    "aliases": ["agile methodologies", "agile development"],
+    "inferred": ["Project Management", "Scrum", "Kanban"]
+  },
+  "scrum": {
+    "name": "Scrum",
+    "category": "soft_skill",
+    "aliases": ["scrum master", "scrum methodology"],
+    "inferred": ["Agile", "Project Management"]
+  },
+  "project management": {
+    "name": "Project Management",
+    "category": "soft_skill",
+    "aliases": ["pmp", "project manager", "technical project management"],
+    "inferred": ["Agile", "Leadership", "Communication", "Planning"]
+  },
+  "aws": {
+    "name": "AWS",
+    "category": "devops",
+    "aliases": ["amazon web services", "amazon ec2", "amazon s3", "aws lambda"],
+    "inferred": ["Cloud Computing", "DevOps", "Infrastructure as Code"]
+  },
+  "azure": {
+    "name": "Azure",
+    "category": "devops",
+    "aliases": ["microsoft azure", "azure devops"],
+    "inferred": ["Cloud Computing", "DevOps", "Infrastructure as Code"]
+  },
+  "gcp": {
+    "name": "GCP",
+    "category": "devops",
+    "aliases": ["google cloud platform", "google cloud"],
+    "inferred": ["Cloud Computing", "DevOps", "Infrastructure as Code"]
+  },
+  "git": {
+    "name": "Git",
+    "category": "tool",
+    "aliases": ["github", "gitlab", "bitbucket", "version control"],
+    "inferred": ["Software Engineering", "Collaboration"]
+  },
+  "system design": {
+    "name": "System Design",
+    "category": "domain",
+    "aliases": ["software architecture", "systems design", "solution architecture"],
+    "inferred": ["Software Engineering", "Scalability", "Microservices"]
+  },
+  "microservices": {
+    "name": "Microservices",
+    "category": "domain",
+    "aliases": ["microservice architecture", "distributed systems"],
+    "inferred": ["Software Engineering", "System Design", "Backend Development"]
+  },
+  "rest api": {
+    "name": "REST API",
+    "category": "domain",
+    "aliases": ["restful api", "rest", "apis", "web api"],
+    "inferred": ["Backend Development", "Web Development", "HTTP"]
+  },
+  "graphql": {
+    "name": "GraphQL",
+    "category": "framework",
+    "aliases": ["graphql api"],
+    "inferred": ["Backend Development", "Web Development", "REST API"]
+  },
+  "next.js": {
+    "name": "Next.js",
+    "category": "framework",
+    "aliases": ["nextjs", "next.js framework"],
+    "inferred": ["React", "JavaScript", "TypeScript", "Frontend Development", "Web Development"]
+  },
+  "vue": {
+    "name": "Vue",
+    "category": "framework",
+    "aliases": ["vuejs", "vue.js"],
+    "inferred": ["JavaScript", "TypeScript", "Frontend Development", "Web Development"]
+  },
+  "angular": {
+    "name": "Angular",
+    "category": "framework",
+    "aliases": ["angularjs", "angular.js", "angular io"],
+    "inferred": ["TypeScript", "JavaScript", "Frontend Development", "Web Development"]
+  },
+  "solidworks": {
+    "name": "SolidWorks",
+    "category": "tool",
+    "aliases": ["solid works"],
+    "inferred": ["CAD", "3D Modeling", "Mechanical Engineering", "Product Design"]
+  },
+  "autocad": {
+    "name": "AutoCAD",
+    "category": "tool",
+    "aliases": ["auto cad"],
+    "inferred": ["CAD", "2D Drafting", "3D Modeling", "Mechanical Engineering"]
+  },
+  "catia": {
+    "name": "CATIA",
+    "category": "tool",
+    "aliases": ["catia v5", "catia v6"],
+    "inferred": ["CAD", "3D Modeling", "Mechanical Engineering", "Aerospace Engineering", "Automotive Design"]
+  },
+  "windchill": {
+    "name": "Windchill",
+    "category": "tool",
+    "aliases": ["ptc windchill"],
+    "inferred": ["PLM", "Product Lifecycle Management", "Data Management"]
+  },
+  "jira": {
+    "name": "Jira",
+    "category": "tool",
+    "aliases": ["atlassian jira"],
+    "inferred": ["Agile", "Scrum", "Project Management", "Collaboration"]
+  },
+  "confluence": {
+    "name": "Confluence",
+    "category": "tool",
+    "aliases": ["atlassian confluence"],
+    "inferred": ["Documentation", "Collaboration"]
+  },
+  "figma": {
+    "name": "Figma",
+    "category": "tool",
+    "aliases": ["figma design"],
+    "inferred": ["UI/UX Design", "Product Design", "Prototyping"]
+  },
+  "ci/cd": {
+    "name": "CI/CD",
+    "category": "devops",
+    "aliases": ["continuous integration", "continuous deployment", "continuous delivery"],
+    "inferred": ["DevOps", "Software Engineering", "Automation"]
+  },
+  "jenkins": {
+    "name": "Jenkins",
+    "category": "devops",
+    "aliases": ["jenkins ci"],
+    "inferred": ["CI/CD", "DevOps", "Automation"]
+  },
+  "github actions": {
+    "name": "GitHub Actions",
+    "category": "devops",
+    "aliases": ["gh actions"],
+    "inferred": ["CI/CD", "DevOps", "Git", "GitHub"]
+  },
+  "elasticsearch": {
+    "name": "Elasticsearch",
+    "category": "database",
+    "aliases": ["elastic", "elk"],
+    "inferred": ["Databases", "Search Engines", "NoSQL", "Log Analysis"]
+  },
+  "langchain": {
+    "name": "LangChain",
+    "category": "framework",
+    "aliases": ["lang chain"],
+    "inferred": ["Artificial Intelligence", "Large Language Models", "Python", "Generative AI"]
+  },
+  "llamaindex": {
+    "name": "LlamaIndex",
+    "category": "framework",
+    "aliases": ["llama index", "gpt index"],
+    "inferred": ["Artificial Intelligence", "Large Language Models", "Python", "Vector Search", "Generative AI"]
+  },
+  "rag": {
+    "name": "RAG",
+    "category": "domain",
+    "aliases": ["retrieval-augmented generation", "retrieval augmented generation"],
+    "inferred": ["Artificial Intelligence", "Large Language Models", "Vector Databases", "Generative AI"]
+  },
+  "nlp": {
+    "name": "NLP",
+    "category": "domain",
+    "aliases": ["natural language processing"],
+    "inferred": ["Artificial Intelligence", "Machine Learning", "Python", "Computational Linguistics"]
+  },
+  "computer vision": {
+    "name": "Computer Vision",
+    "category": "domain",
+    "aliases": ["cv", "image processing", "object detection"],
+    "inferred": ["Artificial Intelligence", "Machine Learning", "Python"]
+  },
+  "data science": {
+    "name": "Data Science",
+    "category": "domain",
+    "aliases": ["data scientist"],
+    "inferred": ["Machine Learning", "Python", "SQL", "Statistical Analysis", "Data Visualization"]
+  },
+  "pandas": {
+    "name": "Pandas",
+    "category": "framework",
+    "aliases": ["python pandas"],
+    "inferred": ["Python", "Data Science", "Data Analysis"]
+  },
+  "numpy": {
+    "name": "NumPy",
+    "category": "framework",
+    "aliases": ["python numpy"],
+    "inferred": ["Python", "Data Science", "Numerical Computing"]
+  },
+  "scikit-learn": {
+    "name": "Scikit-Learn",
+    "category": "framework",
+    "aliases": ["sklearn", "scikit learn"],
+    "inferred": ["Python", "Machine Learning", "Data Science"]
+  },
+  "sql": {
+    "name": "SQL",
+    "category": "programming_language",
+    "aliases": ["structured query language", "ansi sql"],
+    "inferred": ["Databases", "Data Analysis", "Relational Databases"]
+  },
+  "tableau": {
+    "name": "Tableau",
+    "category": "tool",
+    "aliases": ["tableau desktop"],
+    "inferred": ["Data Visualization", "Business Intelligence", "Data Analysis"]
+  },
+  "powerbi": {
+    "name": "PowerBI",
+    "category": "tool",
+    "aliases": ["power bi", "microsoft power bi"],
+    "inferred": ["Data Visualization", "Business Intelligence", "Data Analysis"]
+  },
+  "product design": {
+    "name": "Product Design",
+    "category": "domain",
+    "aliases": ["product designer", "industrial design"],
+    "inferred": ["UI/UX Design", "CAD", "User Research"]
+  },
+  "ui/ux design": {
+    "name": "UI/UX Design",
+    "category": "domain",
+    "aliases": ["ui/ux", "user interface", "user experience", "interaction design"],
+    "inferred": ["Product Design", "Figma", "Web Development"]
+  },
+  "communication": {
+    "name": "Communication",
+    "category": "soft_skill",
+    "aliases": ["written communication", "verbal communication", "presentation skills"],
+    "inferred": ["Collaboration", "Teamwork"]
+  },
+  "leadership": {
+    "name": "Leadership",
+    "category": "soft_skill",
+    "aliases": ["mentoring", "team leading", "management"],
+    "inferred": ["Project Management", "Collaboration"]
+  },
+  "collaboration": {
+    "name": "Collaboration",
+    "category": "soft_skill",
+    "aliases": ["team collaboration", "cross-functional teamwork"],
+    "inferred": ["Communication", "Teamwork"]
+  }
+}
